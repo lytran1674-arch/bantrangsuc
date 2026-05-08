@@ -1,7 +1,7 @@
 <?php
 // $router->get('/','HomeController@index');
 $router->get('/','HomeController@index');
-$router->get('/landingpage','HomeController@landingpage');
+$router->get('/','HomeController@landingpage');
 $router->get('/home','HomeController@home');
 
 //Bai tap tuan
